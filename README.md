@@ -16,7 +16,7 @@ https://dzhamal35.github.io/nexora/
 
 ## Project status
 
-This repository currently contains the public static landing page. Product functionality, integrations, accounts and backend services are not yet implemented. The roadmap will be developed in public as the project grows.
+This repository currently contains the public static landing page and the initial [product roadmap](ROADMAP.md). Product functionality, integrations, user accounts and backend services are not yet implemented. Planned capabilities are not shipped features.
 
 ## Run locally
 
@@ -28,4 +28,4 @@ HTML, CSS and vanilla JavaScript. Hosted with GitHub Pages.
 
 ## License
 
-No open-source license has been assigned yet. All rights reserved by the repository owner unless a separate license is added.
+No open-source license has been assigned yet. All rights are reserved by the repository owner unless a separate license is added.
