@@ -4,9 +4,11 @@
 
 NEXORA is an independent project building a connected ecosystem of practical AI tools for people, entrepreneurs and businesses.
 
-## Live website
+## Explore
 
-https://dzhamal35.github.io/nexora/
+- **[Live website](https://dzhamal35.github.io/nexora/)**
+- **[NEXORA Business interactive concept demo](https://dzhamal35.github.io/nexora/demo.html)**
+- [Product roadmap](ROADMAP.md)
 
 ## Current focus
 
@@ -16,11 +18,11 @@ https://dzhamal35.github.io/nexora/
 
 ## Project status
 
-This repository currently contains the public static landing page and the initial [product roadmap](ROADMAP.md). Product functionality, integrations, user accounts and backend services are not yet implemented. Planned capabilities are not shipped features.
+This repository currently contains a public static landing page, an interactive front-end concept demo, and the initial product roadmap. The demo uses fictional sample data and local browser interactions only. Product functionality, real integrations, user accounts and backend services are not yet implemented. Planned capabilities are not shipped features.
 
 ## Run locally
 
-Open `index.html` in a browser. No build tools or dependencies are required.
+Open `index.html` or `demo.html` in a browser. No build tools or dependencies are required.
 
 ## Technology
 
