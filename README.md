@@ -1,56 +1,18 @@
-# NEXORA
+# NEXORA Мастера
 
-**Intelligence in motion.**
+Русскоязычный маркетплейс мастеров для Москвы и Московской области.
 
-NEXORA is an independent project building a connected ecosystem of practical AI tools for people, entrepreneurs and businesses.
+## Публичная демо-страница
+https://dzhamal35.github.io/nexora/
 
-## Explore
+## Репозиторий
+https://github.com/Dzhamal35/nexora
 
-- **[Public landing page](https://dzhamal35.github.io/nexora/)**
-- **[NEXORA Business concept demo](https://dzhamal35.github.io/nexora/demo.html)**
-- [Product roadmap](ROADMAP.md)
-- [MVP specification](MVP_SPEC.md)
+## Модель
+Заказчик оставляет заявку, мастера откликаются, заказчик выбирает исполнителя. Плановая комиссия платформы — 10% от завершённого заказа. До коммерческого запуска необходимо подключить серверную часть, базу данных, безопасный процесс подтверждения заказов и юридические условия комиссии.
 
-## Product direction
+## Важно
+Текущая GitHub Pages-страница — статическая демонстрация. Формы не отправляют реальные заявки и не создают регистрацию мастеров. Для полноценной работы нужны Supabase и деплой Next.js. Не вводите реальные персональные данные в демонстрационные формы.
 
-The first product is **NEXORA Business**: a focused workspace for independent barbershops and beauty salons to manage customer enquiries, services and appointments.
-
-## Repository structure
-
-- `index.html`, `demo.html` — static GitHub Pages concept site and demo.
-- `src/app` — Next.js application scaffold for the real product.
-- `src/lib/supabase` — Supabase browser and server clients.
-- `supabase/migrations` — PostgreSQL schema and row-level-security migrations.
-- `.env.example` — names of required public application environment variables (no secrets).
-
-## Run the application locally
-
-Requirements: Node.js 20.9+ and npm.
-
-```bash
-npm install
-cp .env.example .env.local
-npm run dev
-```
-
-Open `http://localhost:3000`. The current dashboard uses clearly labelled fictional sample data. It is not connected to a live customer database yet.
-
-## Backend configuration still required
-
-1. Create a Supabase project on the Free plan.
-2. Copy the project URL and publishable/anon key into `.env.local`.
-3. Apply the SQL migrations in `supabase/migrations` in order.
-4. Configure authentication redirect URLs for the final production domain.
-5. Connect the repository to Vercel and add the same public environment variables there.
-
-Never commit `.env.local`, database passwords, Supabase service-role keys, or other private credentials. The service-role key must never be exposed in browser code.
-
-## Deployment status
-
-The static concept site is configured for GitHub Pages. The Next.js application source is scaffolded in this repository but **has not yet been deployed**. Supabase project creation and Vercel deployment remain pending. The interactive demo is not a production service.
-
-Planned capabilities are not shipped features until they are connected, tested and verified.
-
-## License
-
-No open-source license has been assigned yet. All rights are reserved by the repository owner unless a separate license is added.
+## Документация
+См. [MVP_SPEC.md](./MVP_SPEC.md) для объёма продукта и [ROADMAP.md](./ROADMAP.md) для следующих этапов.
